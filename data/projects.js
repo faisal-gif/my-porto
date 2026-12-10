@@ -34,8 +34,8 @@ export const projects = [
       en: 'Rebuilt the portal on Next.js 15 (App Router) and React 19 with Tailwind CSS and daisyUI: channel, focus, tag, photo, writer, and search pages, AMP versions, a zoomable e-paper viewer, plus sitemaps and feeds. Data fetching moved to a server-side fetch helper, and the app runs on a VPS under PM2.',
     },
     result: {
-      id: 'Tampilan modern yang konsisten di seluruh kanal, Core Web Vitals dari failed menjadi passed, dan halaman utama hingga ~90% lebih cepat. Portal kini juga punya akun pembaca: komentar dengan login Google (sesi di cookie httpOnly), simpan berita, dan sambungan akun Kopi Times.',
-      en: 'A modern, consistent look across every channel, Core Web Vitals moved from failed to passed, and key pages became up to ~90% faster. The portal now also has reader accounts: Google sign-in comments (session in an httpOnly cookie), bookmarks, and Kopi Times account linking.',
+      id: 'Portal nasional melayani 6,5 juta+ pengguna dan 9,8 juta page view sepanjang 2026. Tampilan modern yang konsisten di seluruh kanal, Core Web Vitals dari failed menjadi passed, dan halaman utama hingga ~90% lebih cepat. Portal kini juga punya akun pembaca: komentar dengan login Google (sesi di cookie httpOnly), simpan berita, dan sambungan akun Kopi Times.',
+      en: 'The national portal served 6.5M+ users and 9.8M page views in 2026. A modern, consistent look across every channel, Core Web Vitals moved from failed to passed, and key pages became up to ~90% faster. The portal now also has reader accounts: Google sign-in comments (session in an httpOnly cookie), bookmarks, and Kopi Times account linking.',
     },
   },
   {
@@ -151,8 +151,8 @@ export const projects = [
       en: 'Designed a single Laravel + Inertia + React CMS holding all three workflows: roles and permissions separate regional, national, and paid-content scope, while editing, media, and scheduling flows are shared.',
     },
     result: {
-      id: 'Satu sistem menggantikan tiga, anggaran operasional turun signifikan, dan tim publisher dapat direalokasi ke tugas yang lebih strategis.',
-      en: 'One system replaced three, operating budget dropped significantly, and the publisher team was reassigned to more strategic work.',
+      id: 'Satu sistem menggantikan tiga dan menerbitkan 49.000+ berita sepanjang 2026, anggaran operasional turun signifikan, dan tim publisher dapat direalokasi ke tugas yang lebih strategis.',
+      en: 'One system replaced three and published 49,000+ articles in 2026, operating budget dropped significantly, and the publisher team was reassigned to more strategic work.',
     },
   },
   {
@@ -189,7 +189,7 @@ export const projects = [
     slug: 'kopi-times',
     code: 'KOPI',
     gain: true,
-    figure: { id: 'Rp 67,08 jt', en: 'IDR 67.08M' },
+    figure: { id: '1.912 trx', en: '1,912 txns' },
     name: 'Kopi Times',
     url: 'https://kopi.times.co.id/',
     category: 'platform',
@@ -211,15 +211,15 @@ export const projects = [
       en: 'Built a writer-membership app on Laravel 12, Inertia 2, and React: database-driven packages and writing quotas, a TinyMCE writer CMS, auto-generated member cards, and a public no-login news submission form per event. Payments use Tripay closed payment with a self-hosted payment page (users never leave the site) and callback-driven status, plus a two-tier affiliate program with automatic commission accrual.',
     },
     result: {
-      id: 'Aliran pendapatan baru yang berjalan mandiri (Rp 67,08 juta dari 1.567 transaksi oleh 988 pembeli sepanjang 2026), dengan jejak transaksi yang dapat diaudit serta dashboard AI Business Insights (Gemini 1.5 Flash) di CMS yang menganalisis transaksi setahun menjadi temuan dan rekomendasi strategi. Logika pembayaran, atribusi referral, dan pembagian komisi afiliasi dijaga oleh feature test dan unit test PHPUnit.',
-      en: 'A self-running new revenue stream (IDR 67.08M from 1,567 transactions by 988 buyers in 2026), with an auditable transaction trail plus an AI Business Insights dashboard (Gemini 1.5 Flash) in the CMS that analyzes a year of transactions into findings and strategy recommendations. Payment logic, referral attribution, and affiliate commission splits are covered by PHPUnit feature and unit tests.',
+      id: 'Aliran pendapatan baru yang berjalan mandiri (1.912 transaksi dari 1.080 pengguna sepanjang 2026), dengan jejak transaksi yang dapat diaudit serta dashboard AI Business Insights (Gemini 1.5 Flash) di CMS yang menganalisis transaksi setahun menjadi temuan dan rekomendasi strategi. Logika pembayaran, atribusi referral, dan pembagian komisi afiliasi dijaga oleh feature test dan unit test PHPUnit.',
+      en: 'A self-running new revenue stream (1,912 transactions from 1,080 users in 2026), with an auditable transaction trail plus an AI Business Insights dashboard (Gemini 1.5 Flash) in the CMS that analyzes a year of transactions into findings and strategy recommendations. Payment logic, referral attribution, and affiliate commission splits are covered by PHPUnit feature and unit tests.',
     },
   },
   {
     slug: 'ajp-times',
     code: 'AJPT',
     gain: true,
-    figure: { id: 'Rp 61,75 jt', en: 'IDR 61.75M' },
+    figure: { id: '294 trx', en: '294 txns' },
     name: 'AJP Times',
     url: 'https://ajp.times.co.id/',
     category: 'platform',
@@ -241,8 +241,8 @@ export const projects = [
       en: 'Built AJP (Aplikasi Jurnalisme Positif) on Laravel 12, Inertia 2, and React: institutions pick a package (quota, duration, Instagram, e-paper, and WA Channel distribution), pay through Tripay on a self-hosted payment page, then write in a CMS with a moderation flow before publication on TIMES Indonesia. The two-tier affiliate program is shared with Kopi Times.',
     },
     result: {
-      id: 'Pendapatan Rp 61,75 juta dari 251 transaksi oleh 133 pembeli sepanjang 2026, rekonsiliasi manual hilang, dan manajemen memperoleh laporan penjualan real-time beserta analisis AI Gemini 1.5 Flash, grafik tren omzet, dan performa paket. Rekonsiliasi pembayaran, kepemilikan berita, dan komisi afiliasi dijaga oleh test PHPUnit.',
-      en: 'IDR 61.75M from 251 transactions by 133 buyers in 2026, manual reconciliation disappeared, and management gained real-time sales reporting with Gemini 1.5 Flash analysis, revenue-trend charts, and package performance. Payment reconciliation, news ownership, and affiliate commissions are covered by PHPUnit tests.',
+      id: '294 transaksi dari 155 pengguna sepanjang 2026, rekonsiliasi manual hilang, dan manajemen memperoleh laporan penjualan real-time beserta analisis AI Gemini 1.5 Flash, grafik tren omzet, dan performa paket. Rekonsiliasi pembayaran, kepemilikan berita, dan komisi afiliasi dijaga oleh test PHPUnit.',
+      en: '294 transactions from 155 users in 2026, manual reconciliation disappeared, and management gained real-time sales reporting with Gemini 1.5 Flash analysis, revenue-trend charts, and package performance. Payment reconciliation, news ownership, and affiliate commissions are covered by PHPUnit tests.',
     },
   },
   {
