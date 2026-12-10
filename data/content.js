@@ -27,7 +27,7 @@ export const content = {
       boardLabel: 'Papan kutipan dampak',
       columns: { code: 'Kode', value: 'Nilai', change: 'Perubahan', note: 'Keterangan', source: 'Sumber' },
       quotes: [
-        { code: 'REV', value: 'Rp 90,8 jt+', change: 'pendapatan baru', note: 'Platform publikasi berbayar: Kopi Times Rp 45,67 jt, AJP Times Rp 45,2 jt', ref: 'kopi-times' },
+        { code: 'REV', value: 'Rp 128,8 jt+', change: 'pendapatan baru', note: 'Platform publikasi berbayar sepanjang 2026: Kopi Times Rp 67,08 jt, AJP Times Rp 61,75 jt', ref: 'kopi-times' },
         { code: 'LOAD', value: '~90%', change: 'lebih cepat', note: 'Halaman utama portal berita; Core Web Vitals dari failed menjadi passed', ref: 'times-nasional' },
         { code: 'CMS', value: '3 → 1', change: '−2 sistem', note: 'CMS editor daerah, nasional, dan konten berbayar disatukan', ref: 'newsroom' },
         { code: 'USR', value: '~80', change: 'jurnalis', note: 'Pengguna aktif portal reporter', ref: 'reporter' },
@@ -56,13 +56,14 @@ export const content = {
       filterBy: 'Tampilkan proyek dengan {tech}',
       clearFilter: 'Hapus filter {tech}',
       groups: [
-        { name: 'Bahasa Pemrograman', items: ['JavaScript', 'TypeScript', 'PHP', 'SQL', 'HTML/CSS'] },
+        { name: 'Bahasa Pemrograman', items: ['JavaScript', 'TypeScript', 'PHP', 'Go', 'SQL', 'HTML/CSS'] },
         {
           name: 'Framework & Library',
-          items: ['Laravel', 'React.js', 'Next.js', 'Inertia.js', 'Node.js', 'Nest.js', 'PHP Slim', 'Tailwind CSS', 'Shadcn UI', 'Bootstrap'],
+          items: ['Laravel', 'React.js', 'Next.js', 'Inertia.js', 'Gin', 'Node.js', 'Nest.js', 'PHP Slim', 'Tailwind CSS', 'daisyUI', 'shadcn/ui', 'Bootstrap'],
         },
         { name: 'Database', items: ['MySQL', 'MongoDB'] },
-        { name: 'Cloud & DevOps', items: ['AWS S3', 'Docker', 'PM2', 'RunCloud', 'Git'] },
+        { name: 'Cloud & DevOps', items: ['AWS S3', 'Docker', 'Queues', 'PM2', 'RunCloud', 'Git'] },
+        { name: 'Testing & Integrasi', items: ['PHPUnit', 'OpenAPI', 'Tripay'] },
         { name: 'AI', items: ['Integrasi LLM (Google Gemini API)', 'ChatGPT', 'Gemini', 'Claude', 'Claude Code'] },
         { name: 'Soft Skills', items: ['Problem-Solving', 'Patience', 'Curiosity', 'Adaptability'] },
       ],
@@ -74,7 +75,7 @@ export const content = {
       items: [
         {
           company: 'PT Dawai Citra Semesta (TIMES Indonesia)',
-          figure: 'Rp 90,8 jt+',
+          figure: 'Rp 128,8 jt+',
           figureNote: 'pendapatan baru',
           role: 'Full Stack Web Developer',
           period: 'Agu 2024 – Sekarang',
@@ -82,9 +83,11 @@ export const content = {
           points: [
             'Mengelola siklus pengembangan software end-to-end untuk seluruh ekosistem media digital: portal publik, CMS internal, tools reporter, dan platform event.',
             'Menggabungkan 3 CMS terpisah (editor daerah, editor nasional, dan editor konten berbayar) menjadi satu CMS newsroom terpusat (Laravel, Inertia.js, React).',
-            'Membangun platform publikasi berbayar untuk Kopi Times dan AJP Times dengan pendapatan baru lebih dari Rp 90,8 juta, termasuk ringkasan penjualan otomatis dengan Google Gemini API.',
+            'Membangun platform publikasi berbayar untuk Kopi Times dan AJP Times dengan pendapatan lebih dari Rp 128,8 juta dari 1.800+ transaksi sepanjang 2026, termasuk dashboard AI Business Insights (Gemini 1.5 Flash) yang merangkum temuan dan rekomendasi strategi.',
             'Memodernisasi portal berita nasional dan daerah dengan Next.js serta mengoptimalkan REST API: Core Web Vitals dari failed menjadi passed dan halaman utama hingga ~90% lebih cepat.',
-            'Membangun portal reporter yang digunakan ~80 jurnalis, serta sistem media storage dan CDN internal berbasis AWS S3.',
+            'Memigrasi API berita nasional (PHP Slim) dan daerah (Nest.js) ke Go (Gin) tanpa mengubah kontrak: 59 endpoint dengan uji kesamaan JSON otomatis, cache TTL in-memory, dokumentasi OpenAPI, dan image Docker ~27 MB.',
+            'Membangun portal reporter yang digunakan ~80 jurnalis, serta CDN media internal (Laravel 12, React, AWS S3) dengan konversi WebP berbasis queue dan REST API ber-API key.',
+            'Menulis feature test dan unit test PHPUnit untuk pembayaran, rekonsiliasi pembayaran, komisi afiliasi, dan kepemilikan data.',
             'Berkolaborasi dengan redaksi, jurnalis, dan manajemen untuk mendigitalkan alur kerja yang sebelumnya manual.',
             'Memanfaatkan AI-assisted tools untuk mempercepat debugging, refactoring, dan dokumentasi.',
           ],
@@ -212,7 +215,7 @@ export const content = {
       boardLabel: 'Impact quote board',
       columns: { code: 'Code', value: 'Last', change: 'Change', note: 'Note', source: 'Source' },
       quotes: [
-        { code: 'REV', value: 'IDR 90.8M+', change: 'new revenue', note: 'Paid publishing platforms: Kopi Times IDR 45.67M, AJP Times IDR 45.2M', ref: 'kopi-times' },
+        { code: 'REV', value: 'IDR 128.8M+', change: 'new revenue', note: 'Paid publishing platforms in 2026: Kopi Times IDR 67.08M, AJP Times IDR 61.75M', ref: 'kopi-times' },
         { code: 'LOAD', value: '~90%', change: 'faster', note: 'Key news portal pages; Core Web Vitals moved from failed to passed', ref: 'times-nasional' },
         { code: 'CMS', value: '3 → 1', change: '−2 systems', note: 'Regional, national, and paid-content CMS editors merged into one', ref: 'newsroom' },
         { code: 'USR', value: '~80', change: 'journalists', note: 'Active users of the reporter portal', ref: 'reporter' },
@@ -241,13 +244,14 @@ export const content = {
       filterBy: 'Show listings using {tech}',
       clearFilter: 'Clear {tech} filter',
       groups: [
-        { name: 'Languages', items: ['JavaScript', 'TypeScript', 'PHP', 'SQL', 'HTML/CSS'] },
+        { name: 'Languages', items: ['JavaScript', 'TypeScript', 'PHP', 'Go', 'SQL', 'HTML/CSS'] },
         {
           name: 'Frameworks & Libraries',
-          items: ['Laravel', 'React.js', 'Next.js', 'Inertia.js', 'Node.js', 'Nest.js', 'PHP Slim', 'Tailwind CSS', 'Shadcn UI', 'Bootstrap'],
+          items: ['Laravel', 'React.js', 'Next.js', 'Inertia.js', 'Gin', 'Node.js', 'Nest.js', 'PHP Slim', 'Tailwind CSS', 'daisyUI', 'shadcn/ui', 'Bootstrap'],
         },
         { name: 'Databases', items: ['MySQL', 'MongoDB'] },
-        { name: 'Cloud & DevOps', items: ['AWS S3', 'Docker', 'PM2', 'RunCloud', 'Git'] },
+        { name: 'Cloud & DevOps', items: ['AWS S3', 'Docker', 'Queues', 'PM2', 'RunCloud', 'Git'] },
+        { name: 'Testing & Integrations', items: ['PHPUnit', 'OpenAPI', 'Tripay'] },
         { name: 'AI', items: ['LLM integration (Google Gemini API)', 'ChatGPT', 'Gemini', 'Claude', 'Claude Code'] },
         { name: 'Soft Skills', items: ['Problem-Solving', 'Patience', 'Curiosity', 'Adaptability'] },
       ],
@@ -259,7 +263,7 @@ export const content = {
       items: [
         {
           company: 'PT Dawai Citra Semesta (TIMES Indonesia)',
-          figure: 'IDR 90.8M+',
+          figure: 'IDR 128.8M+',
           figureNote: 'new revenue',
           role: 'Full Stack Web Developer',
           period: 'Aug 2024 – Present',
@@ -267,9 +271,11 @@ export const content = {
           points: [
             'Own the end-to-end software development cycle for the whole digital media ecosystem: public portals, internal CMS, reporter tools, and the event platform.',
             'Consolidated 3 separate CMS platforms (regional editor, national editor, and paid-content editor) into one centralised newsroom CMS (Laravel, Inertia.js, React).',
-            'Built a paid publishing platform for Kopi Times and AJP Times that generated IDR 90.8M+ in new revenue, including automated sales summaries with the Google Gemini API.',
+            'Built a paid publishing platform for Kopi Times and AJP Times that generated IDR 128.8M+ from 1,800+ paid transactions in 2026, including an AI Business Insights dashboard (Gemini 1.5 Flash) that turns transactions into findings and strategy recommendations.',
             'Modernised the national and regional news portals with Next.js and optimised REST APIs: Core Web Vitals went from failed to passed and key pages became up to ~90% faster.',
-            'Built a reporter portal used by ~80 journalists, plus an internal media storage and CDN system on AWS S3.',
+            'Migrated the national (PHP Slim) and regional (Nest.js) news APIs to Go (Gin) as drop-in replacements: 59 endpoints with automated JSON parity checks, in-memory TTL caching, OpenAPI docs, and ~27 MB Docker images.',
+            'Built a reporter portal used by ~80 journalists, plus an internal media CDN (Laravel 12, React, AWS S3) with queued WebP conversion and an API-key REST API.',
+            'Wrote PHPUnit feature and unit tests for payments, payment reconciliation, affiliate commissions, and data ownership.',
             'Work with editors, journalists, and management to digitise previously manual workflows.',
             'Use AI-assisted tools to speed up debugging, refactoring, and documentation.',
           ],

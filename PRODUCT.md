@@ -19,7 +19,7 @@ Personal branding landing page for Mochamad Faisal Rahman, Full-Stack Web Develo
 
 ## Positioning
 
-An engineer whose work is measured in business outcomes, not a technology list: he runs a national-scale media web ecosystem (TIMES Indonesia) end to end, merged 3 CMS platforms into 1, made key pages up to ~90% faster (Core Web Vitals failed → passed), and shipped paid publishing platforms that generated IDR 90.8M+ in new revenue. The site leads with these numbers (owner-confirmed direction, Nov 2026: "Engineer yang berdampak").
+An engineer whose work is measured in business outcomes, not a technology list: he runs a national-scale media web ecosystem (TIMES Indonesia) end to end, merged 3 CMS platforms into 1, made key pages up to ~90% faster (Core Web Vitals failed → passed), and shipped paid publishing platforms that generated IDR 128.8M+ in new revenue in 2026. The site leads with these numbers (owner-confirmed direction, Nov 2026: "Engineer yang berdampak").
 
 ## Operating Context
 
@@ -40,7 +40,7 @@ Next.js (App Router) single page with anchor navigation plus `/[locale]/projects
 
 ## Evidence on Hand
 
-- Metrics confirmed by the owner's CV (Nov 2026): 3 → 1 CMS consolidation; ~90% faster key pages; Core Web Vitals failed → passed; IDR 90.8M+ new revenue (Kopi Times IDR 45.67M, AJP Times IDR 45.2M); reporter portal used by ~80 journalists; Google Gemini API sales summaries; 10 production web products (`data/projects.js`).
+- Metrics confirmed by the owner's CV (Nov 2026): 3 → 1 CMS consolidation; ~90% faster key pages; Core Web Vitals failed → passed; IDR 128.8M+ net paid revenue in 2026 (Kopi Times IDR 67.08M from 1,567 transactions by 988 buyers; AJP Times IDR 61.75M from 251 transactions by 133 buyers; source: CMS transaction report, 1 Jan–31 Dec 2026); reporter portal used by ~80 journalists; Gemini 1.5 Flash AI Business Insights dashboard in the CMS (findings + strategy recommendations over a year of transactions); 10 production web products (`data/projects.js`).
 - Public live links: timesindonesia.co.id, malang.times.co.id, kopi.times.co.id, ajp.times.co.id, event.times.co.id.
 - No testimonials, client logos, or screenshots on hand. Do not fabricate any.
 

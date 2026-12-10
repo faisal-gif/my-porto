@@ -1,0 +1,3 @@
+# PDF dibuat ReportLab bisa berisi teks ASCII murni; tandai biner agar
+# konversi CRLF di Windows tidak merusak offset xref di dalam file.
+*.pdf binary
