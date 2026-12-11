@@ -124,7 +124,7 @@ export default function Hero({ locale, dict }) {
 
         <div className="mt-5 flex flex-wrap items-center gap-3 sm:mt-6">
           <a
-            href={site.cv}
+            href={t(site.cv, locale)}
             download
             className="font-narrow inline-flex h-11 items-center gap-2.5 bg-primary px-5 text-sm font-bold tracking-wide text-primary-foreground uppercase transition-opacity hover:opacity-85 sm:h-12 sm:px-6 sm:text-base"
           >

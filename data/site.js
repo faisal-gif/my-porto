@@ -12,7 +12,8 @@ export const site = {
   // TODO: ganti dengan nomor WhatsApp asli (format internasional tanpa "+")
   whatsapp: 'https://wa.me/62895389118844',
 
-  cv: '/cv/Mochamad-Faisal-Rahman-CV.pdf',
+  // Disalin otomatis oleh build_cv.py (project_one_percent). Pakai lewat t(site.cv, locale).
+  cv: { id: '/cv/Mochamad-Faisal-Rahman-CV-Indonesia.pdf', en: '/cv/Mochamad-Faisal-Rahman-CV.pdf' },
 
   // TODO: ganti setelah domain final ditentukan (dipakai untuk metadata, sitemap, OG)
   url: 'https://my-portofolio-faisal.vercel.app',

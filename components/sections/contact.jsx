@@ -1,9 +1,10 @@
 import Section from '@/components/section'
 import { site, socials } from '@/data/site'
 import { socialIcons, Mail, Download, ArrowRight } from '@/components/icons'
+import { t } from '@/lib/i18n'
 
 /** Meja order: email sebagai order utama, kanal lain sebagai slip bergaris. */
-export default function Contact({ dict }) {
+export default function Contact({ locale, dict }) {
   const { contact } = dict
   const channels = socials.filter(({ key }) => key !== 'email')
 
@@ -25,7 +26,7 @@ export default function Contact({ dict }) {
             </span>
           </a>
           <a
-            href={site.cv}
+            href={t(site.cv, locale)}
             download
             className="font-narrow mt-6 inline-flex h-12 items-center gap-2.5 bg-primary px-6 text-base font-bold tracking-wide text-primary-foreground uppercase transition-opacity hover:opacity-85"
           >
