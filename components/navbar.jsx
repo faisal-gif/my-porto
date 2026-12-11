@@ -3,6 +3,7 @@
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
 import { site } from '@/data/site'
+import { t } from '@/lib/i18n'
 import { Menu, Close, Download } from '@/components/icons'
 import ThemeToggle from '@/components/theme-toggle'
 import LangToggle from '@/components/lang-toggle'
@@ -49,7 +50,7 @@ export default function Navbar({ locale, dict }) {
           <LangToggle locale={locale} label={dict.nav.switchLang} />
           <ThemeToggle label={dict.nav.toggleTheme} />
           <a
-            href={site.cv}
+            href={t(site.cv, locale)}
             download
             aria-label={dict.nav.downloadCv}
             className="font-narrow inline-flex h-9 items-center gap-2 bg-primary px-3 text-sm font-bold tracking-wide text-primary-foreground uppercase transition-opacity hover:opacity-85 sm:px-3.5"

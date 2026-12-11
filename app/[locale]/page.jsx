@@ -47,7 +47,7 @@ export default async function HomePage({ params }) {
       <Experience dict={dict} />
       <Projects locale={locale} dict={dict} />
       <Education dict={dict} />
-      <Contact dict={dict} />
+      <Contact locale={locale} dict={dict} />
     </>
   )
 }
