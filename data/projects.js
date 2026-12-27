@@ -76,8 +76,8 @@ export const projects = [
     category: 'backend',
     stack: ['Go', 'Gin', 'PHP Slim', 'REST API', 'MySQL', 'Docker', 'Git', 'VPS'],
     impact: {
-      id: 'Mengoptimalkan API portal nasional untuk lonjakan traffic skala nasional, lalu memigrasikannya dari PHP (Slim) ke Go (Gin) sebagai pengganti langsung: 41 endpoint dengan kontrak JSON identik.',
-      en: 'Optimised the national portal API for national-scale traffic surges, then migrated it from PHP (Slim) to Go (Gin) as a drop-in replacement: 41 endpoints with an identical JSON contract.',
+      id: 'Mengoptimalkan API portal nasional untuk lonjakan traffic skala nasional, lalu memigrasikannya dari PHP (Slim) ke Go (Gin) sebagai pengganti langsung: 41 endpoint dengan kontrak API yang dipertahankan.',
+      en: 'Optimised the national portal API for national-scale traffic surges, then migrated it from PHP (Slim) to Go (Gin) as a drop-in replacement: 41 endpoints with the API contract preserved.',
     },
     role: {
       id: 'Full Stack Web Developer — backend dan optimasi basis data.',
