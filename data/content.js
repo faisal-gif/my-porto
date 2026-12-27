@@ -164,7 +164,7 @@ export const content = {
       gpa: 'IPK 3,62 / 4,00',
       highlightsTitle: 'Sertifikasi',
       highlights: [
-        'Sertifikasi Kompetensi BNSP — Junior Mobile Programmer',
+        'Sertifikasi Kompetensi BNSP — Pemrograman Software Komputer (berlaku hingga Des 2025)',
         'Digital Talent Scholarship (Kominfo) — Junior Mobile Programming',
         'HackerRank — Software Engineer Certificate',
         'HackerRank — REST API (Intermediate) Certificate',
@@ -353,7 +353,7 @@ export const content = {
       gpa: 'GPA 3.62 / 4.00',
       highlightsTitle: 'Certifications',
       highlights: [
-        'BNSP Competency Certification — Junior Mobile Programmer',
+        'BNSP Competency Certification — Computer Software Programming (valid until Dec 2025)',
         'Digital Talent Scholarship (Kominfo) — Junior Mobile Programming',
         'HackerRank — Software Engineer Certificate',
         'HackerRank — REST API (Intermediate) Certificate',
